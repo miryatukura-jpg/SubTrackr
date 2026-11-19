@@ -31,7 +31,6 @@ yarn-error.*
 
 # Local env files
 .env*.local
-.env
 
 # TypeScript
 *.tsbuildinfo
@@ -44,7 +43,6 @@ ios/
 # IDE / Tools
 .claude/
 .idea/
-.vscode/settings.json
 !.vscode/extensions.json
 _typechain_tmp/
 _tc_verify/
@@ -176,3 +174,4 @@ bundle-size-report.json
 size-limit-report*.json
 jest-babel.config.js.bak
 .metro-health-check*
+config.bat
